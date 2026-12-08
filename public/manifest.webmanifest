@@ -1,0 +1,19 @@
+{
+  "name": "PlanThunder",
+  "short_name": "PlanThunder",
+  "description": "记录你投入在爱好上的每一份时间，兑换成只涨不跌的积累。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f1",
+  "theme_color": "#f7f5f1",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

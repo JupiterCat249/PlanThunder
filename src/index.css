@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f7f5f1;
+  --color-surface: #ffffff;
+  --color-ink: #1c1917;
+  --color-soft: #57534e;
+  --color-mute: #8b857e;
+  --color-line: #e8e3db;
+  --color-accent: #ea580c;
+  --color-accent-weak: #fdf0e7;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* 移动端安全区：避免内容顶到刘海/状态栏下面 */
+.safe-top {
+  padding-top: calc(1.25rem + env(safe-area-inset-top));
+}
+
+@media (min-width: 640px) {
+  .safe-top {
+    padding-top: 1.5rem;
+  }
+}
+
+/* iOS 上小于 16px 的输入框会触发自动放大 */
+input,
+textarea {
+  font-size: 16px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.22s ease-out;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.94);
+  }
+  60% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-pop {
+  animation: pop 0.18s ease-out;
+}
